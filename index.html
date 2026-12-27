@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Create, customize and download QR codes easily.">
+
+    <title>CJ7 | QR Code Generator</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script type="module" src="js/app.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                CJ7<span> QR</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#generator">Generator</a></li>
+                <li><a href="#history">History</a></li>
+                <li><a href="pages/about.html">About</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <p class="hero-tag">SIMPLE . FAST . SECURE</p>
+
+            <h1>
+                Create Your Own
+                <span>QR Code</span>
+            </h1>
+
+            <p>
+                Generate, customize and download QR codes
+                within seconds.
+            </p>
+
+        </section>
+
+
+        <!-- Generator Section -->
+        <section class="generator-section" id="generator">
+
+            <div class="generator-container">
+
+                <!-- Input Area -->
+                <article class="generator-card">
+
+                    <h2>QR Code Generator</h2>
+
+                    <p class="section-description">
+                        Enter your content to generate a QR code.
+                    </p>
+
+                    <!-- QR Type -->
+                    <div class="input-group">
+
+                        <label for="qrType">Select QR Type</label>
+
+                        <select id="qrType">
+                            <option value="text">Text / URL</option>
+                            <option value="location">Location</option>
+                        </select>
+
+                    </div>
+
+
+                    <!-- Text Input -->
+                    <div class="input-group" id="textInputGroup">
+
+                        <label for="qrText">Enter Text or URL</label>
+
+                        <textarea
+                            id="qrText"
+                            placeholder="Enter your text or website URL..."
+                            rows="4"></textarea>
+
+                    </div>
+
+
+                    <!-- Location Input -->
+                    <div class="input-group hidden" id="locationInputGroup">
+
+                        <label for="locationInput">
+                            Enter Location
+                        </label>
+
+                        <input
+                            type="text"
+                            id="locationInput"
+                            placeholder="Example: Coimbatore Railway Station">
+
+                    </div>
+
+
+                    <!-- QR Customization -->
+                    <div class="customization">
+
+                        <h3>Customize QR Code</h3>
+
+                        <div class="color-options">
+
+                            <div class="input-group">
+
+                                <label for="qrColor">
+                                    QR Color
+                                </label>
+
+                                <input
+                                    type="color"
+                                    id="qrColor"
+                                    value="#6B2929">
+
+                            </div>
+
+                            <div class="input-group">
+
+                                <label for="bgColor">
+                                    Background Color
+                                </label>
+
+                                <input
+                                    type="color"
+                                    id="bgColor"
+                                    value="#FFF8ED">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Generate Button -->
+                    <button type="button" id="generateBtn"
+                        class="primary-btn">
+                        Generate QR Code
+                    </button>
+
+                    <p id="errorMessage" class="error-message"
+                        role="alert"></p>
+
+                </article>
+
+
+                <!-- Preview Area -->
+                <article class="preview-card">
+
+                    <h2>Your QR Code</h2>
+
+                    <div class="qr-preview" id="qrPreview">
+
+                        <p id="previewPlaceholder">
+                            Your QR code will appear here.
+                        </p>
+
+                        <canvas id="qrCanvas"
+                            width="320"
+                            height="320"
+                            hidden>
+                        </canvas>
+
+                    </div>
+
+                    <button type="button" id="downloadBtn"
+                        class="secondary-btn" disabled>
+                        Download PNG
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- History Section -->
+        <section class="history-section" id="history">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>QR Code History</h2>
+                    <p>Your recently generated QR codes.</p>
+                </div>
+
+                <button type="button" id="clearHistoryBtn"
+                    class="clear-btn">
+                    Clear History
+                </button>
+
+            </div>
+
+            <div class="history-container" id="historyContainer">
+
+                <p id="emptyHistory">
+                    No QR codes generated yet.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            © 2026 CJ7 QR Generator.
+            All Rights Reserved.
+        </p>
+
+       
+
+    </footer>
+
+</body>
+</html>
